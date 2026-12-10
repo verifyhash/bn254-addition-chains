@@ -1,0 +1,46 @@
+{
+  "title": "BN254 (alt_bn128) and Grumpkin: constant-time addition chains for base- and scalar-field inversion and square root",
+  "upload_type": "software",
+  "description": "<p>Constant-time addition chains for the five core exponentiations of the BN254 (alt_bn128) / Grumpkin curve cycle, p = 0x30644e72e131a029b85045b68181585d97816a916871ca8d3c208c16d87cfd47 and r = 0x30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000001, r - 1 = 2<sup>28</sup>t. Grumpkin swaps the two fields, so the chains serve both curves.</p><p>Fr square root (t-1)/2: 260 = 221 S + 39 M (gnark-crypto 270 = 221 S + 49 M; halo2curves 355 = 256 S + 99 M). Fp square root (p+1)/4: 291 = 250 S + 41 M (gnark-crypto 300 = 246 S + 54 M; halo2curves 512 = 256 S + 256 M). Fp inverse square root (p-3)/4: 291 = 250 S + 41 M (gnark-crypto 301 = 245 S + 56 M). Fr inversion r-2: 293 = 250 S + 43 M. Fp inversion p-2: 294 = 252 S + 42 M.</p><p>Against mmcloughlin/addchain v0.4.0 (addchain search, default settings): 270, 300, 301, 305 and 303 operations; the chains here are 10, 9, 10, 12 and 9 operations shorter. None of these lengths is proved optimal.</p><p>Contents: each chain in addchain-style notation (.acc), as an explicit step index list (*_steps.txt), and a zero-dependency Python verifier (verify.py) that rebuilds every chain from 1, checks operation counts, final exponents and peak live registers, and runs 100 modular checks per chain.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "addition chain",
+    "BN254",
+    "alt_bn128",
+    "Grumpkin",
+    "square root",
+    "Fermat inversion",
+    "constant-time",
+    "pairing-friendly curves",
+    "Ethereum",
+    "elliptic curve cryptography"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://verifyhash.com/research/bn254-addition-chains/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Consensys/gnark-crypto/tree/e2877ae1b6d32242e73372af127e5cd96d62cc46",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/privacy-scaling-explorations/halo2curves/tree/a9bf4473b5007ce0b45e71ded4ca63dd97f8636a",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mmcloughlin/addchain",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}

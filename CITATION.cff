@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these addition chains, please cite them as below."
+title: "BN254 (alt_bn128) and Grumpkin: constant-time addition chains for base- and scalar-field inversion and square root"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/verifyhash/bn254-addition-chains"
+url: "https://verifyhash.com/research/bn254-addition-chains/"
+abstract: "Constant-time addition chains for the BN254 (alt_bn128) / Grumpkin cycle: Fr square root 260 = 221 S + 39 M, Fp square root and inverse square root 291 = 250 S + 41 M, Fr inversion 293 = 250 S + 43 M, Fp inversion 294 = 252 S + 42 M; 9-10 operations shorter than the gnark-crypto square-root chains and 9-12 shorter than mmcloughlin/addchain v0.4.0; with a zero-dependency Python verifier."
+keywords:
+  - addition chain
+  - BN254
+  - alt_bn128
+  - Grumpkin
+  - square root
+  - Fermat inversion
+  - constant-time
