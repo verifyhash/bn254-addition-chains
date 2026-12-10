@@ -10,6 +10,7 @@ date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/verifyhash/bn254-addition-chains"
 url: "https://verifyhash.com/research/bn254-addition-chains/"
+doi: "10.5281/zenodo.25039920"
 abstract: "Constant-time addition chains for the BN254 (alt_bn128) / Grumpkin cycle: Fr square root 260 = 221 S + 39 M, Fp square root and inverse square root 291 = 250 S + 41 M, Fr inversion 293 = 250 S + 43 M, Fp inversion 294 = 252 S + 42 M; 9-10 operations shorter than the gnark-crypto square-root chains and 9-12 shorter than mmcloughlin/addchain v0.4.0; with a zero-dependency Python verifier."
 keywords:
   - addition chain

@@ -1,5 +1,7 @@
 # BN254 (`alt_bn128`) & Grumpkin — Constant-Time Addition Chains for Inversion and Square Root
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25039920.svg)](https://doi.org/10.5281/zenodo.25039920)
+
 Author: **VerifyHash** (<https://verifyhash.com>)  
 Date: 2026
 
@@ -64,6 +66,10 @@ python3 verify.py
 ```
 
 Verifies all 5 `.acc` schedules and all 5 `*_steps.txt` index files starting strictly from `{1}`, confirms exact `(S, M)` counts and peak live registers, and checks **100/100** random modular exponentiations per chain (`500/500` total).
+
+## Cite
+
+VerifyHash (2026). *BN254 (alt_bn128) and Grumpkin: constant-time addition chains for base- and scalar-field inversion and square root.* Zenodo. <https://doi.org/10.5281/zenodo.25039920>
 
 ## License
 
